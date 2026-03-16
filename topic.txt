@@ -1,0 +1,18 @@
+9-02-26
+Callstack
+Event Loop
+promis,resolve
+stack overflow
+call back 
+
+
+12-2-26
+promise
+resolve
+reject
+catch
+async
+await
+
+16-02-2026
+fetch from api
